@@ -58,7 +58,7 @@ Va aparte para que VCC siga liviano: instálalo solo si lo necesitas.
 - **Calidad y verificación:** `hechos-antes-de-editar` · `bucle-verificacion` · `impacto-cambios` · `buscar-antes-de-construir` · `puerta-de-cierre`
 - **Negocio y contenido:** `lanzamiento-marketing` · `inversionistas` · `seo` · `redes-sociales` · `video` · `youtube`
 
-## Comandos (15, en los dos idiomas)
+## Comandos (33, en los dos idiomas)
 
 | Español | English | Qué hace |
 |---|---|---|
@@ -77,6 +77,24 @@ Va aparte para que VCC siga liviano: instálalo solo si lo necesitas.
 | `/costos` | `/costs` | Gasto por proyecto y por día |
 | `/exportar` | `/export` | Lleva VCC a Cursor, Codex o Gemini CLI |
 | `/barra-estado` | `/statusline` | Configura la barra de estado |
+| `/nueva-funcion` | `/feature` | Función nueva guiada: explorar, diseñar, aprobar, implementar y verificar |
+| `/requisitos` | `/prd` | Documento de requisitos (PRD) a partir de una idea |
+| `/cobertura` | `/coverage` | Cobertura de pruebas y las pruebas que faltan |
+| `/puerta-calidad` | `/quality-gate` | Verificación completa hasta APROBADO |
+| `/revisar-pr` | `/review-pr` | Revisión de un PR de GitHub |
+| `/revisar-issue` | `/issue-review` | Análisis y plan para un issue |
+| `/actualizar-docs` | `/update-docs` | Documentación al día con el código |
+| `/iniciar-proyecto` | `/project-init` | CLAUDE.md con comandos reales y reglas |
+| `/punto-control` | `/checkpoint` | Commit local de respaldo y nota de dónde quedó |
+| `/bucle` | `/loop` | Trabajo autónomo hacia una meta verificable, con límites |
+| `/construir-app` | `/build-app` | App desde una idea con el ciclo planificador, generador y evaluador |
+| `/evaluar` | `/eval` | Puntúa el resultado de la última tarea |
+| `/aparte` | `/aside` | Pregunta aparte sin perder la tarea |
+| `/crear-skill` | `/skill-create` | Skill nueva con su prueba |
+| `/auditar-produccion` | `/prod-audit` | ¿Está listo para producción? |
+| `/perimetro` | `/perimeter` | Auditoría pasiva de un dominio (OWASP 2025) |
+| `/diagnosticar-red` | `/net-diagnose` | Por qué un servicio no responde, capa por capa |
+| `/abrir-codigo` | `/open-source` | Preparar un proyecto para publicarlo como código abierto |
 
 Si un nombre choca con un comando propio de Claude Code (por ejemplo `/review` o `/export`), usa el prefijo: `/vcc:export`.
 

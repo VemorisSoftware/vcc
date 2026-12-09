@@ -1,5 +1,8 @@
 # Cambios
 
+## 0.8.0 — 2026-12-09
+- **18 comandos nuevos en español e inglés** (de 15 a 33): `/nueva-funcion`, `/requisitos`, `/cobertura`, `/puerta-calidad`, `/revisar-pr`, `/revisar-issue`, `/actualizar-docs`, `/iniciar-proyecto`, `/punto-control`, `/bucle`, `/construir-app`, `/evaluar`, `/aparte`, `/crear-skill`, `/auditar-produccion`, `/perimetro`, `/diagnosticar-red` y `/abrir-codigo`, cada uno con su versión en inglés. Inspirados en los comandos de ECC (MIT) y conectados a las skills y agentes de VCC.
+
 ## 0.7.0 — 2026-12-09
 - **26 agentes nuevos en VCC base** (adaptados de ECC, en español): calidad (`cazador-fallos-silenciosos`, `simplificador`, `analista-tipos`, `analista-pruebas-pr`, `analista-comentarios`, `revisor-commits`), entender código (`explorador-codigo`, `extractor-especificaciones`, `buscador-documentacion`), agentes (`evaluador-agentes`, `operador-bucles`, `optimizador-arnes`, `planificador-gan`, `generador-gan`, `evaluador-gan`, `revisor-rag`, `analista-conversaciones`), trabajo (`jefe-de-gabinete`), redes (`arquitecto-redes`, `diagnosticador-redes`, `revisor-config-red`, `arquitecto-homelab`), código abierto (`preparador-fork`, `saneador-opensource`, `empaquetador-opensource`) y `revisor-ruby`.
 - VCC base pasa de 18 a 44 agentes; con VCC Extra son 108.

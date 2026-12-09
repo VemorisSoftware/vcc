@@ -24,6 +24,10 @@ Agentes adaptados / adapted agents: `cazador-fallos-silenciosos`, `simplificador
 `analista-conversaciones`, `arquitecto-redes`, `diagnosticador-redes`, `revisor-config-red`,
 `arquitecto-homelab`, `saneador-opensource`, `empaquetador-opensource`, `preparador-fork` y `revisor-ruby`.
 
+Los comandos `/nueva-funcion`, `/requisitos`, `/cobertura`, `/puerta-calidad`, `/revisar-pr`,
+`/revisar-issue`, `/actualizar-docs`, `/iniciar-proyecto`, `/punto-control`, `/bucle`, `/construir-app`,
+`/evaluar`, `/aparte`, `/crear-skill` y sus versiones en inglés se inspiran en comandos de ECC.
+
 ```
 MIT License
 

@@ -60,7 +60,7 @@ Agents reply in the language you write in.
 - **Quality and verification:** `hechos-antes-de-editar` · `bucle-verificacion` · `impacto-cambios` · `buscar-antes-de-construir` · `puerta-de-cierre`
 - **Business and content:** `lanzamiento-marketing` · `inversionistas` · `seo` · `redes-sociales` · `video` · `youtube`
 
-## Commands (15, in both languages)
+## Commands (33, in both languages)
 
 | English | Español | What it does |
 |---|---|---|
@@ -79,6 +79,24 @@ Agents reply in the language you write in.
 | `/costs` | `/costos` | Spend per project and per day |
 | `/export` | `/exportar` | Bring VCC to Cursor, Codex or Gemini CLI |
 | `/statusline` | `/barra-estado` | Set up the status line |
+| `/nueva-funcion` | `/feature` | Guided new feature: explore, design, approve, implement and verify |
+| `/requisitos` | `/prd` | Product requirements document from an idea |
+| `/cobertura` | `/coverage` | Test coverage and the missing tests |
+| `/puerta-calidad` | `/quality-gate` | Full verification until PASS |
+| `/revisar-pr` | `/review-pr` | Review a GitHub PR |
+| `/revisar-issue` | `/issue-review` | Analysis and plan for an issue |
+| `/actualizar-docs` | `/update-docs` | Docs in line with the code |
+| `/iniciar-proyecto` | `/project-init` | CLAUDE.md with real commands and rules |
+| `/punto-control` | `/checkpoint` | Local backup commit and where things stand |
+| `/bucle` | `/loop` | Autonomous work toward a verifiable goal, with limits |
+| `/construir-app` | `/build-app` | App from an idea with the planner, generator and evaluator loop |
+| `/evaluar` | `/eval` | Score the last task's output |
+| `/aparte` | `/aside` | Side question without losing the task |
+| `/crear-skill` | `/skill-create` | New skill with its test |
+| `/auditar-produccion` | `/prod-audit` | Is it ready for production? |
+| `/perimetro` | `/perimeter` | Passive domain audit (OWASP 2025) |
+| `/diagnosticar-red` | `/net-diagnose` | Why a service is unreachable, layer by layer |
+| `/abrir-codigo` | `/open-source` | Prepare a project for open-source release |
 
 If a name clashes with a built-in Claude Code command (e.g. `/review` or `/export`), use the prefix: `/vcc:export`.
 
