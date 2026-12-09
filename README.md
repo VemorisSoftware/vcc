@@ -40,12 +40,12 @@ Va aparte para que VCC siga liviano: instálalo solo si lo necesitas.
 | `guia-tdd` · `depurador` | Pruebas primero · causa raíz de bugs |
 | `resolvedor-build` · `refactorizador` | Build en verde · limpieza sin cambiar comportamiento |
 
-## Skills (30)
+## Skills (31)
 
 - **Lenguajes:** `c-forge` · `typescript` · `vue` · `swiftui` · `swift-concurrencia` · `cpp-moderno` · `audio-tiempo-real` · `python` · `rust` · `go` · `java-kotlin` · `php-laravel` · `flutter`
 - **Plataformas:** `cloudflare-workers` · `api-rest`
 - **Forma de trabajar:** `tdd` · `listo-para-pr` · `seguridad` · `calidad-codigo` · `errores` · `git` · `dependencias` · `contexto` · `memoria-proyecto` · `reglas`
-- **Negocio y contenido:** `lanzamiento-marketing` · `inversionistas` · `seo` · `redes-sociales` · `video`
+- **Negocio y contenido:** `lanzamiento-marketing` · `inversionistas` · `seo` · `redes-sociales` · `video` · `youtube`
 
 ## Comandos (15, en los dos idiomas)
 

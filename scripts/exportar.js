@@ -49,8 +49,11 @@ function reemplazarSeccion(archivo, contenido, titulo) {
 function copiarSkills(proyecto, skills) {
   const destino = path.join(proyecto, '.vcc', 'skills');
   for (const s of skills) {
-    fs.mkdirSync(path.join(destino, s.nombre), { recursive: true });
-    fs.copyFileSync(path.join(s.carpeta, 'SKILL.md'), path.join(destino, s.nombre, 'SKILL.md'));
+    // Copia la carpeta completa: algunas skills traen guías y herramientas además del SKILL.md.
+    fs.cpSync(s.carpeta, path.join(destino, s.nombre), {
+      recursive: true,
+      filter: (origen) => !origen.includes('__pycache__'),
+    });
   }
 }
 
