@@ -1,6 +1,6 @@
 {
   "name": "vcc",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "VCC (Vemoris Claude Code): agentes, skills, comandos, memoria por proyecto y hooks de seguridad en español e inglés. / Bilingual agents, skills, commands, per-project memory and security hooks for Claude Code.",
   "author": {
     "name": "Vemoris Software",

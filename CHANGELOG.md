@@ -1,5 +1,10 @@
 # Cambios
 
+## 0.6.0 — 2026-12-09
+- **Seguridad y calidad (tanda 1 de ECC):** 10 skills nuevas en español: `perimetro-web` (auditoría OWASP 2025 pasiva), `modo-cuidado`, `seguridad-agentes`, `revision-mcp`, `auditoria-produccion`, `hechos-antes-de-editar`, `bucle-verificacion`, `impacto-cambios`, `buscar-antes-de-construir` y `puerta-de-cierre`.
+- **`seguridad` ampliada:** XSS, CSRF, límites de uso, exposición de datos, pagos y webhooks, dependencias, pruebas de seguridad y una guía de nube (`seguridad/nube.md`).
+- **Avisos de terceros** en `AVISO-TERCEROS.md` (ECC y youtube-agent-skill, ambos MIT).
+
 ## 0.5.0 — 2026-12-09
 - **YouTube:** skill `youtube` con 11 tareas para llevar un canal (guion con gancho puntuado, título y miniatura, retención, cortes de edición, Shorts, capítulos, SEO, comentarios, plan semanal, auditoría y tendencias del nicho), con guías en español y 6 herramientas en Python que entienden español e inglés. Adaptada de youtube-agent-skill de Jake Schincariol (MIT); el aviso está en `skills/youtube/AVISO-TERCEROS.md`.
 - **Exportar:** `/exportar` ahora copia la carpeta completa de cada skill (guías y herramientas incluidas), no solo el `SKILL.md`.

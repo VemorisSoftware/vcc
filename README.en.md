@@ -42,11 +42,13 @@ It ships separately so VCC stays lean: install it only if you need it.
 
 Agents reply in the language you write in.
 
-## Skills (31)
+## Skills (41)
 
 - **Languages:** `c-forge` · `typescript` · `vue` · `swiftui` · `swift-concurrencia` · `cpp-moderno` · `audio-tiempo-real` · `python` · `rust` · `go` · `java-kotlin` · `php-laravel` · `flutter`
 - **Platforms:** `cloudflare-workers` · `api-rest`
-- **Ways of working:** `tdd` · `listo-para-pr` · `seguridad` · `calidad-codigo` · `errores` · `git` · `dependencias` · `contexto` · `memoria-proyecto` · `reglas`
+- **Ways of working:** `tdd` · `listo-para-pr` · `calidad-codigo` · `errores` · `git` · `dependencias` · `contexto` · `memoria-proyecto` · `reglas`
+- **Security:** `seguridad` · `perimetro-web` · `modo-cuidado` · `seguridad-agentes` · `revision-mcp` · `auditoria-produccion`
+- **Quality and verification:** `hechos-antes-de-editar` · `bucle-verificacion` · `impacto-cambios` · `buscar-antes-de-construir` · `puerta-de-cierre`
 - **Business and content:** `lanzamiento-marketing` · `inversionistas` · `seo` · `redes-sociales` · `video` · `youtube`
 
 ## Commands (15, in both languages)
@@ -131,3 +133,5 @@ npm test
 ## License
 
 MIT © Vemoris Software. See [LICENSE](LICENSE).
+
+Skills adapted from third-party projects (ECC and youtube-agent-skill, both MIT) carry their notice in [AVISO-TERCEROS.md](AVISO-TERCEROS.md).

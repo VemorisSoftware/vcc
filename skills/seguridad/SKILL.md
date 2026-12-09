@@ -42,5 +42,38 @@ Verifica tipo por contenido (no por extensión), renombra, guarda fuera de la ra
 ## Datos personales
 Guarda lo mínimo, define cuánto tiempo, cifra lo sensible, nunca en logs. Considera la Ley 19.628 (Chile) y su actualización, y el RGPD si hay usuarios en Europa.
 
+## XSS
+- El framework escapa por defecto; no lo desactives (`innerHTML`, `v-html`, `dangerouslySetInnerHTML`) con datos del usuario.
+- Si hay que mostrar HTML de usuarios, límpialo con una biblioteca mantenida (DOMPurify o similar) con lista permitida.
+- CSP con `script-src` sin `'unsafe-inline'` ni `'unsafe-eval'`, `object-src 'none'` y `base-uri 'self'`.
+
+## CSRF
+- Formularios y acciones que cambian datos: token anti-CSRF o verificación de `Origin` / `Sec-Fetch-Site`.
+- `SameSite=Lax` ayuda, pero no reemplaza al token en flujos entre sitios.
+- Nunca cambies datos con `GET`.
+
+## Límites de uso
+- Por IP y por cuenta en login, registro, recuperación, envío de correos y cualquier endpoint caro.
+- Responde `429` con `Retry-After`; registra los rechazos.
+
+## Exposición de datos
+- Los errores al cliente no muestran trazas, SQL ni rutas internas.
+- Las respuestas devuelven solo los campos necesarios (nada de `select *` hacia el cliente).
+- Los logs no guardan contraseñas, tokens, tarjetas ni documentos de identidad.
+
+## Pagos y webhooks
+- Verifica la firma del webhook antes de leer el contenido.
+- Cada webhook es idempotente: el mismo evento dos veces no cobra ni entrega dos veces.
+- Claves de prueba y de producción separadas.
+
+## Dependencias
+- Archivo de bloqueo siempre en el repo; en CI, instalación exacta (`npm ci`, `pip install --require-hashes`, `cargo --locked`).
+- Auditoría en CI (`npm audit`, `pip-audit`, `cargo audit`) y revisión antes de agregar una dependencia nueva.
+
+## Pruebas de seguridad
+Agrega pruebas que demuestren el rechazo: usuario sin permiso → 403, entrada inválida → 400, exceso de intentos → 429, token vencido → 401.
+
 ## Despliegue
 HTTPS obligatorio, cabeceras (`Content-Security-Policy`, `Strict-Transport-Security`, `X-Content-Type-Options`), CORS solo para orígenes conocidos, dependencias auditadas en CI.
+
+Para la nube (permisos, red, CI/CD, Cloudflare, respaldos) lee `nube.md` en esta carpeta.
