@@ -1,5 +1,9 @@
 # Cambios
 
+## 0.5.0 — 2026-12-09
+- **YouTube:** skill `youtube` con 11 tareas para llevar un canal (guion con gancho puntuado, título y miniatura, retención, cortes de edición, Shorts, capítulos, SEO, comentarios, plan semanal, auditoría y tendencias del nicho), con guías en español y 6 herramientas en Python que entienden español e inglés. Adaptada de youtube-agent-skill de Jake Schincariol (MIT); el aviso está en `skills/youtube/AVISO-TERCEROS.md`.
+- **Exportar:** `/exportar` ahora copia la carpeta completa de cada skill (guías y herramientas incluidas), no solo el `SKILL.md`.
+
 ## 0.4.0 — 2026-11-25
 - **VCC Extra:** segundo plugin opcional con 64 agentes especialistas (`/plugin install vcc-extra@vcc`). Con VCC suman 82 agentes.
 - Primera versión pública.

@@ -42,12 +42,12 @@ It ships separately so VCC stays lean: install it only if you need it.
 
 Agents reply in the language you write in.
 
-## Skills (30)
+## Skills (31)
 
 - **Languages:** `c-forge` · `typescript` · `vue` · `swiftui` · `swift-concurrencia` · `cpp-moderno` · `audio-tiempo-real` · `python` · `rust` · `go` · `java-kotlin` · `php-laravel` · `flutter`
 - **Platforms:** `cloudflare-workers` · `api-rest`
 - **Ways of working:** `tdd` · `listo-para-pr` · `seguridad` · `calidad-codigo` · `errores` · `git` · `dependencias` · `contexto` · `memoria-proyecto` · `reglas`
-- **Business and content:** `lanzamiento-marketing` · `inversionistas` · `seo` · `redes-sociales` · `video`
+- **Business and content:** `lanzamiento-marketing` · `inversionistas` · `seo` · `redes-sociales` · `video` · `youtube`
 
 ## Commands (15, in both languages)
 
