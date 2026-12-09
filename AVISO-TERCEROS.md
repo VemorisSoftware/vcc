@@ -17,6 +17,13 @@ Skills adaptadas / adapted skills: `perimetro-web`, `modo-cuidado`, `seguridad-a
 `impacto-cambios`, `buscar-antes-de-construir`, `puerta-de-cierre` y partes de `seguridad`
 (incluida `seguridad/nube.md`).
 
+Agentes adaptados / adapted agents: `cazador-fallos-silenciosos`, `simplificador`, `analista-tipos`,
+`analista-pruebas-pr`, `analista-comentarios`, `revisor-commits`, `evaluador-agentes`, `operador-bucles`,
+`optimizador-arnes`, `planificador-gan`, `generador-gan`, `evaluador-gan`, `revisor-rag`,
+`jefe-de-gabinete`, `explorador-codigo`, `extractor-especificaciones`, `buscador-documentacion`,
+`analista-conversaciones`, `arquitecto-redes`, `diagnosticador-redes`, `revisor-config-red`,
+`arquitecto-homelab`, `saneador-opensource`, `empaquetador-opensource`, `preparador-fork` y `revisor-ruby`.
+
 ```
 MIT License
 

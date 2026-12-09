@@ -84,12 +84,12 @@ test('comandos en español e inglés tienen el mismo número', () => {
   assert.equal(n % 2, 0);
 });
 
-test('VCC Extra: 64 agentes válidos, sin nombres repetidos con VCC', () => {
+test('VCC Extra: 64 agentes válidos, sin nombres repetidos con VCC (108 en total)', () => {
   const dirExtra = path.join(RAIZ, 'plugins', 'vcc-extra', 'agents');
   const extra = fs.readdirSync(dirExtra);
   assert.equal(extra.length, 64);
   const base = new Set(fs.readdirSync(path.join(RAIZ, 'agents')));
-  assert.equal(base.size + extra.length, 82, 'VCC + VCC Extra = 82 agentes');
+  assert.equal(base.size + extra.length, 108, 'VCC + VCC Extra = 108 agentes');
   for (const f of extra) {
     assert.ok(!base.has(f), `nombre repetido: ${f}`);
     const { campos, cuerpo } = frontmatter(path.join(dirExtra, f));

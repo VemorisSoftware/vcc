@@ -21,11 +21,11 @@ Requiere Node.js 18 o superior. Para usar VCC en **Cursor, Codex o Gemini CLI**,
 /plugin install vcc-extra@vcc
 ```
 
-Con VCC Extra tienes **82 agentes** en total. Frameworks (Next.js, React Native, Svelte, Angular, Astro, NestJS, Django, FastAPI, Spring Boot, .NET, Compose, Tauri/Electron), juegos y audio (Unity, Unreal, Godot, JUCE, DSP, three.js, shaders), datos e IA (PostgreSQL, SQLite/D1, Redis, MongoDB, análisis, ML, apps con IA, servidores MCP), infraestructura (Docker, Kubernetes, Terraform, GitHub Actions, Cloudflare, AWS, observabilidad, DNS y correo), calidad y seguridad (E2E, rendimiento, accesibilidad, dependencias, concurrencia, fuzzing, criptografía, auditoría web, compiladores, WebAssembly), producto (documentación, traducción ES/EN, diseño UI, textos de interfaz, sistemas de diseño, migraciones, GraphQL) y negocio (pagos con Webpay, facturación electrónica SII, temas legales, SEO, marketing, redacción, inversionistas, gestión de proyectos, publicación de versiones y App Store).
+Con VCC Extra tienes **108 agentes** en total. Frameworks (Next.js, React Native, Svelte, Angular, Astro, NestJS, Django, FastAPI, Spring Boot, .NET, Compose, Tauri/Electron), juegos y audio (Unity, Unreal, Godot, JUCE, DSP, three.js, shaders), datos e IA (PostgreSQL, SQLite/D1, Redis, MongoDB, análisis, ML, apps con IA, servidores MCP), infraestructura (Docker, Kubernetes, Terraform, GitHub Actions, Cloudflare, AWS, observabilidad, DNS y correo), calidad y seguridad (E2E, rendimiento, accesibilidad, dependencias, concurrencia, fuzzing, criptografía, auditoría web, compiladores, WebAssembly), producto (documentación, traducción ES/EN, diseño UI, textos de interfaz, sistemas de diseño, migraciones, GraphQL) y negocio (pagos con Webpay, facturación electrónica SII, temas legales, SEO, marketing, redacción, inversionistas, gestión de proyectos, publicación de versiones y App Store).
 
 Va aparte para que VCC siga liviano: instálalo solo si lo necesitas.
 
-## Agentes (18)
+## Agentes (44)
 
 | Agente | Para qué |
 |---|---|
@@ -39,6 +39,15 @@ Va aparte para que VCC siga liviano: instálalo solo si lo necesitas.
 | `revisor-jvm` · `revisor-php` · `revisor-flutter` | Java/Kotlin · PHP/Laravel · Dart/Flutter |
 | `guia-tdd` · `depurador` | Pruebas primero · causa raíz de bugs |
 | `resolvedor-build` · `refactorizador` | Build en verde · limpieza sin cambiar comportamiento |
+| `revisor-ruby` · `revisor-commits` | Ruby/Rails · mensajes de commit |
+| `cazador-fallos-silenciosos` · `simplificador` | Errores tragados · código más simple sin cambiar comportamiento |
+| `analista-tipos` · `analista-pruebas-pr` · `analista-comentarios` | Diseño de tipos · pruebas de un PR · comentarios que mienten |
+| `explorador-codigo` · `extractor-especificaciones` · `buscador-documentacion` | Entender código ajeno · reglas reales del sistema · documentación oficial al día |
+| `evaluador-agentes` · `operador-bucles` · `optimizador-arnes` | Puntuar resultados · agentes autónomos que no se pierden · configuración medida con evaluaciones |
+| `planificador-gan` · `generador-gan` · `evaluador-gan` | Construir una app iterando contra una rúbrica |
+| `revisor-rag` · `analista-conversaciones` · `jefe-de-gabinete` | Sistemas RAG · convertir errores repetidos en reglas · ordenar correo y mensajes (sin enviar nada) |
+| `arquitecto-redes` · `diagnosticador-redes` · `revisor-config-red` · `arquitecto-homelab` | Diseño de redes · diagnóstico por capas · revisión de configuraciones · red de la casa y VPS |
+| `preparador-fork` · `saneador-opensource` · `empaquetador-opensource` | Publicar como código abierto sin filtrar nada |
 
 ## Skills (41)
 

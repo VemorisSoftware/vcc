@@ -1,5 +1,9 @@
 # Cambios
 
+## 0.7.0 — 2026-12-09
+- **26 agentes nuevos en VCC base** (adaptados de ECC, en español): calidad (`cazador-fallos-silenciosos`, `simplificador`, `analista-tipos`, `analista-pruebas-pr`, `analista-comentarios`, `revisor-commits`), entender código (`explorador-codigo`, `extractor-especificaciones`, `buscador-documentacion`), agentes (`evaluador-agentes`, `operador-bucles`, `optimizador-arnes`, `planificador-gan`, `generador-gan`, `evaluador-gan`, `revisor-rag`, `analista-conversaciones`), trabajo (`jefe-de-gabinete`), redes (`arquitecto-redes`, `diagnosticador-redes`, `revisor-config-red`, `arquitecto-homelab`), código abierto (`preparador-fork`, `saneador-opensource`, `empaquetador-opensource`) y `revisor-ruby`.
+- VCC base pasa de 18 a 44 agentes; con VCC Extra son 108.
+
 ## 0.6.0 — 2026-12-09
 - **Seguridad y calidad (tanda 1 de ECC):** 10 skills nuevas en español: `perimetro-web` (auditoría OWASP 2025 pasiva), `modo-cuidado`, `seguridad-agentes`, `revision-mcp`, `auditoria-produccion`, `hechos-antes-de-editar`, `bucle-verificacion`, `impacto-cambios`, `buscar-antes-de-construir` y `puerta-de-cierre`.
 - **`seguridad` ampliada:** XSS, CSRF, límites de uso, exposición de datos, pagos y webhooks, dependencias, pruebas de seguridad y una guía de nube (`seguridad/nube.md`).

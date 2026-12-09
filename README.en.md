@@ -21,11 +21,11 @@ Requires Node.js 18+. To use VCC in **Cursor, Codex or Gemini CLI**, see [`/expo
 /plugin install vcc-extra@vcc
 ```
 
-With VCC Extra you get **82 agents** in total. Frameworks (Next.js, React Native, Svelte, Angular, Astro, NestJS, Django, FastAPI, Spring Boot, .NET, Compose, Tauri/Electron), games and audio (Unity, Unreal, Godot, JUCE, DSP, three.js, shaders), data and AI (PostgreSQL, SQLite/D1, Redis, MongoDB, analysis, ML, AI apps, MCP servers), infrastructure (Docker, Kubernetes, Terraform, GitHub Actions, Cloudflare, AWS, observability, DNS and email), quality and security (E2E, performance, accessibility, dependencies, concurrency, fuzzing, cryptography, web auditing, compilers, WebAssembly), product (docs, ES/EN translation, UI design, UX copy, design systems, migrations, GraphQL) and business (Webpay payments, Chilean SII e-invoicing, legal topics, SEO, marketing, writing, investors, project management, releases and App Store).
+With VCC Extra you get **108 agents** in total. Frameworks (Next.js, React Native, Svelte, Angular, Astro, NestJS, Django, FastAPI, Spring Boot, .NET, Compose, Tauri/Electron), games and audio (Unity, Unreal, Godot, JUCE, DSP, three.js, shaders), data and AI (PostgreSQL, SQLite/D1, Redis, MongoDB, analysis, ML, AI apps, MCP servers), infrastructure (Docker, Kubernetes, Terraform, GitHub Actions, Cloudflare, AWS, observability, DNS and email), quality and security (E2E, performance, accessibility, dependencies, concurrency, fuzzing, cryptography, web auditing, compilers, WebAssembly), product (docs, ES/EN translation, UI design, UX copy, design systems, migrations, GraphQL) and business (Webpay payments, Chilean SII e-invoicing, legal topics, SEO, marketing, writing, investors, project management, releases and App Store).
 
 It ships separately so VCC stays lean: install it only if you need it.
 
-## Agents (18)
+## Agents (44)
 
 | Agent | Purpose |
 |---|---|
@@ -39,6 +39,15 @@ It ships separately so VCC stays lean: install it only if you need it.
 | `revisor-jvm` · `revisor-php` · `revisor-flutter` | Java/Kotlin · PHP/Laravel · Dart/Flutter |
 | `guia-tdd` · `depurador` | Test-first · bug root cause |
 | `resolvedor-build` · `refactorizador` | Green build · behavior-preserving cleanup |
+| `revisor-ruby` · `revisor-commits` | Ruby/Rails · commit messages |
+| `cazador-fallos-silenciosos` · `simplificador` | Swallowed errors · simpler code without behavior changes |
+| `analista-tipos` · `analista-pruebas-pr` · `analista-comentarios` | Type design · PR test quality · lying comments |
+| `explorador-codigo` · `extractor-especificaciones` · `buscador-documentacion` | Understand unfamiliar code · real system rules · current official docs |
+| `evaluador-agentes` · `operador-bucles` · `optimizador-arnes` | Score outputs · autonomous agents that stay on track · eval-measured setup |
+| `planificador-gan` · `generador-gan` · `evaluador-gan` | Build an app iterating against a rubric |
+| `revisor-rag` · `analista-conversaciones` · `jefe-de-gabinete` | RAG systems · turn repeated mistakes into rules · triage email and messages (never sends) |
+| `arquitecto-redes` · `diagnosticador-redes` · `revisor-config-red` · `arquitecto-homelab` | Network design · layer-by-layer diagnosis · config review · home network and VPS |
+| `preparador-fork` · `saneador-opensource` · `empaquetador-opensource` | Open-source a project without leaking anything |
 
 Agents reply in the language you write in.
 
