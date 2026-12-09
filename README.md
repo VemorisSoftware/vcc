@@ -49,13 +49,14 @@ Va aparte para que VCC siga liviano: instálalo solo si lo necesitas.
 | `arquitecto-redes` · `diagnosticador-redes` · `revisor-config-red` · `arquitecto-homelab` | Diseño de redes · diagnóstico por capas · revisión de configuraciones · red de la casa y VPS |
 | `preparador-fork` · `saneador-opensource` · `empaquetador-opensource` | Publicar como código abierto sin filtrar nada |
 
-## Skills (41)
+## Skills (61)
 
 - **Lenguajes:** `c-forge` · `typescript` · `vue` · `swiftui` · `swift-concurrencia` · `cpp-moderno` · `audio-tiempo-real` · `python` · `rust` · `go` · `java-kotlin` · `php-laravel` · `flutter`
 - **Plataformas:** `cloudflare-workers` · `api-rest`
 - **Forma de trabajar:** `tdd` · `listo-para-pr` · `calidad-codigo` · `errores` · `git` · `dependencias` · `contexto` · `memoria-proyecto` · `reglas`
 - **Seguridad:** `seguridad` · `perimetro-web` · `modo-cuidado` · `seguridad-agentes` · `revision-mcp` · `auditoria-produccion`
 - **Calidad y verificación:** `hechos-antes-de-editar` · `bucle-verificacion` · `impacto-cambios` · `buscar-antes-de-construir` · `puerta-de-cierre`
+- **Agentes e IA:** `auditoria-agentes` · `comparar-agentes` · `herramientas-de-agentes` · `depurar-agentes` · `autoevaluacion` · `ingenieria-agentica` · `bucles-autonomos` · `aprendizaje-continuo` · `consejo` · `costos-llm` · `presupuesto-contexto` · `mejorar-prompts` · `busqueda-iterativa` · `trabajo-en-paralelo` · `evaluaciones` · `orquestar-plan` · `doble-revision` · `servidores-mcp` · `regex-o-llm` · `investigacion-profunda`
 - **Negocio y contenido:** `lanzamiento-marketing` · `inversionistas` · `seo` · `redes-sociales` · `video` · `youtube`
 
 ## Comandos (33, en los dos idiomas)

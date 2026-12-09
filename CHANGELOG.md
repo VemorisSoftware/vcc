@@ -1,5 +1,8 @@
 # Cambios
 
+## 0.9.0 — 2026-12-09
+- **Agentes e IA (tanda 2 de ECC):** 20 skills nuevas en español que reúnen unas 28 de ECC: `auditoria-agentes` (12 capas), `comparar-agentes`, `herramientas-de-agentes`, `depurar-agentes`, `autoevaluacion`, `ingenieria-agentica`, `bucles-autonomos`, `aprendizaje-continuo`, `consejo`, `costos-llm`, `presupuesto-contexto`, `mejorar-prompts`, `busqueda-iterativa`, `trabajo-en-paralelo`, `evaluaciones`, `orquestar-plan`, `doble-revision`, `servidores-mcp`, `regex-o-llm` e `investigacion-profunda`. VCC pasa de 41 a 61 skills.
+
 ## 0.8.0 — 2026-12-09
 - **18 comandos nuevos en español e inglés** (de 15 a 33): `/nueva-funcion`, `/requisitos`, `/cobertura`, `/puerta-calidad`, `/revisar-pr`, `/revisar-issue`, `/actualizar-docs`, `/iniciar-proyecto`, `/punto-control`, `/bucle`, `/construir-app`, `/evaluar`, `/aparte`, `/crear-skill`, `/auditar-produccion`, `/perimetro`, `/diagnosticar-red` y `/abrir-codigo`, cada uno con su versión en inglés. Inspirados en los comandos de ECC (MIT) y conectados a las skills y agentes de VCC.
 

@@ -14,7 +14,11 @@ https://github.com/affaan-m/ECC
 
 Skills adaptadas / adapted skills: `perimetro-web`, `modo-cuidado`, `seguridad-agentes`,
 `revision-mcp`, `hechos-antes-de-editar`, `auditoria-produccion`, `bucle-verificacion`,
-`impacto-cambios`, `buscar-antes-de-construir`, `puerta-de-cierre` y partes de `seguridad`
+`impacto-cambios`, `buscar-antes-de-construir`, `puerta-de-cierre`, `auditoria-agentes`,
+`comparar-agentes`, `herramientas-de-agentes`, `depurar-agentes`, `autoevaluacion`, `ingenieria-agentica`,
+`bucles-autonomos`, `aprendizaje-continuo`, `consejo`, `costos-llm`, `presupuesto-contexto`,
+`mejorar-prompts`, `busqueda-iterativa`, `trabajo-en-paralelo`, `evaluaciones`, `orquestar-plan`,
+`doble-revision`, `servidores-mcp`, `regex-o-llm`, `investigacion-profunda` y partes de `seguridad`
 (incluida `seguridad/nube.md`).
 
 Agentes adaptados / adapted agents: `cazador-fallos-silenciosos`, `simplificador`, `analista-tipos`,

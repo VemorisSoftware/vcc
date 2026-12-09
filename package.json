@@ -1,6 +1,6 @@
 {
   "name": "vcc",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "private": true,
   "description": "VCC (Vemoris Claude Code): agentes, skills, comandos y hooks de seguridad en español e inglés para Claude Code",
   "license": "MIT",

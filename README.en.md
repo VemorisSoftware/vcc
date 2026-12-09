@@ -51,13 +51,14 @@ It ships separately so VCC stays lean: install it only if you need it.
 
 Agents reply in the language you write in.
 
-## Skills (41)
+## Skills (61)
 
 - **Languages:** `c-forge` · `typescript` · `vue` · `swiftui` · `swift-concurrencia` · `cpp-moderno` · `audio-tiempo-real` · `python` · `rust` · `go` · `java-kotlin` · `php-laravel` · `flutter`
 - **Platforms:** `cloudflare-workers` · `api-rest`
 - **Ways of working:** `tdd` · `listo-para-pr` · `calidad-codigo` · `errores` · `git` · `dependencias` · `contexto` · `memoria-proyecto` · `reglas`
 - **Security:** `seguridad` · `perimetro-web` · `modo-cuidado` · `seguridad-agentes` · `revision-mcp` · `auditoria-produccion`
 - **Quality and verification:** `hechos-antes-de-editar` · `bucle-verificacion` · `impacto-cambios` · `buscar-antes-de-construir` · `puerta-de-cierre`
+- **Agents and AI:** `auditoria-agentes` · `comparar-agentes` · `herramientas-de-agentes` · `depurar-agentes` · `autoevaluacion` · `ingenieria-agentica` · `bucles-autonomos` · `aprendizaje-continuo` · `consejo` · `costos-llm` · `presupuesto-contexto` · `mejorar-prompts` · `busqueda-iterativa` · `trabajo-en-paralelo` · `evaluaciones` · `orquestar-plan` · `doble-revision` · `servidores-mcp` · `regex-o-llm` · `investigacion-profunda`
 - **Business and content:** `lanzamiento-marketing` · `inversionistas` · `seo` · `redes-sociales` · `video` · `youtube`
 
 ## Commands (33, in both languages)
